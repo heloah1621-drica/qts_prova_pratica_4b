@@ -10,17 +10,26 @@
 #          (Fase Novo Green) e refatore com dicionario (Fase Novo Refactor).
 # ==============================================================================
 
+
+
+
+# from app.biblioteca.emprestimo import calcular_multa_atraso
+
+# def test_entrada_invalida():
+#     assert calcular_multa_atraso(0) == 0.00
+
+# def test_multa_atraso_leve_de_1_a_7_dias():
+#     assert calcular_multa_atraso(7) == 10.50
+
+# def test_atraso_prolongado_de_7_dias():
+#     assert calcular_multa_atraso(15) == 50.0
+
 from app.biblioteca.emprestimo import calcular_multa_atraso
 
-def test_entrada_invalida():
-    assert calcular_multa_atraso(0) == 0.00
+def test_desconto_para_professor():
+    assert calcular_multa_atraso(10,"PROFESSOR") == 17.5
 
-def test_multa_atraso_leve_de_1_a_7_dias():
-    assert calcular_multa_atraso(4) == 6.00
-
-def test_atraso_prolongado_de_7_dias():
-    assert calcular_multa_atraso(15) == 50.0
-
-#  calculo: (8 * 3.00) + 5.00 = 29.010
+def test_desconto_para_funcionario():
+    assert calcular_multa_atraso(10, "FUNCIONARIO") == 35.0
 
 
