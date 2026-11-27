@@ -27,9 +27,9 @@
 from app.biblioteca.emprestimo import calcular_multa_atraso
 
 def test_desconto_para_professor():
-    assert calcular_multa_atraso(10,"PROFESSOR") == 17.5
+    assert calcular_multa_atraso("PROFESSOR",10) == 17.5
 
 def test_desconto_para_funcionario():
-    assert calcular_multa_atraso(10, "FUNCIONARIO") == 35.0
+    assert calcular_multa_atraso("FUNCIONARIO",10) == 35.0
 
 
